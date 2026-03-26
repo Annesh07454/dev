@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury World Travel Guide</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fa;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    background: url('https://source.unsplash.com/1600x900/?travel,world') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 50px;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* CONTAINER */
+.container {
+    padding: 40px;
+}
+
+/* CARD DESIGN */
+.card {
+    display: flex;
+    background: white;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.card:hover {
+    transform: scale(1.02);
+}
+
+/* IMAGE */
+.card img {
+    width: 40%;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.content {
+    padding: 20px;
+    width: 60%;
+}
+
+.content h2 {
+    margin-top: 0;
+}
+
+.details {
+    margin: 10px 0;
+    color: #555;
+}
+
+.price {
+    font-size: 22px;
+    color: #2a9d8f;
+    font-weight: bold;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.discount {
+    color: red;
+    font-weight: bold;
+}
+
+/* BUTTON */
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #0077b6;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #023e8a;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #023e8a;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>🌍 Explore The World With Exclusive Deals</h1>
+</div>
+
+<div class="container">
+
+<!-- PARIS -->
+<div class="card">
+<img src="https://source.unsplash.com/600x400/?paris,eiffel,tower">
+<div class="content">
+<h2>🇫🇷 Paris, France</h2>
+<p class="details">🗓 Duration: 5 Days | 🏨 4-Star Hotel | 🍽 Free Breakfast</p>
+<p>Enjoy the romantic city of lights, visit Eiffel Tower, Louvre Museum & Seine River Cruise.</p>
+<p class="old-price">$1400</p>
+<p class="price">$1200 <span class="discount">(15% OFF)</span></p>
+<button>Book Now</button>
+</div>
+</div>
+
+<!-- TOKYO -->
+<div class="card">
+<img src="https://source.unsplash.com/600x400/?tokyo,night,city">
+<div class="content">
+<h2>🇯🇵 Tokyo, Japan</h2>
+<p class="details">🗓 Duration: 6 Days | 🏨 5-Star Hotel | 🚄 Bullet Train Tour</p>
+<p>Experience futuristic city life, anime culture, temples, and delicious Japanese cuisine.</p>
+<p class="old-price">$1700</p>
+<p class="price">$1500 <span class="discount">(10% OFF)</span></p>
+<button>Book Now</button>
+</div>
+</div>
+
+<!-- MALDIVES -->
+<div class="card">
+<img src="https://source.unsplash.com/600x400/?maldives,beach,resort">
+<div class="content">
+<h2>🏝 Maldives</h2>
+<p class="details">🗓 Duration: 4 Days | 🏨 Beach Villa | 🛥 Water Activities</p>
+<p>Relax in crystal-clear water villas, enjoy snorkeling, sunset cruises & luxury stay.</p>
+<p class="old-price">$2000</p>
+<p class="price">$1600 <span class="discount">(20% OFF)</span></p>
+<button>Book Now</button>
+</div>
+</div>
+
+<!-- NEW YORK -->
+<div class="card">
+<img src="https://source.unsplash.com/600x400/?newyork,skyline">
+<div class="content">
+<h2>🇺🇸 New York, USA</h2>
+<p class="details">🗓 Duration: 5 Days | 🏨 City Hotel | 🎭 Broadway Show</p>
+<p>Explore Times Square, Central Park, Statue of Liberty & enjoy nightlife.</p>
+<p class="old-price">$1600</p>
+<p class="price">$1400 <span class="discount">(12% OFF)</span></p>
+<button>Book Now</button>
+</div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Luxury Travel Guide ✈️ | Designed for Travelers</p>
+</footer>
+
+</body>
+</html>
